@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-01T05:06:10.456855",
+  "trained_at": "2026-12-01T08:19:04.664004",
   "model_ready": true,
   "n_trades": 4659,
   "win_rate": 0.333,
@@ -195,11 +195,6 @@
   "period_stable": false,
   "accuracy_history": [
     {
-      "trained_at": "2026-09-28",
-      "roc_auc": 0.717,
-      "n_trades": 3919
-    },
-    {
       "trained_at": "2026-10-05",
       "roc_auc": 0.737,
       "n_trades": 4279
@@ -243,6 +238,11 @@
       "trained_at": "2026-12-01",
       "roc_auc": 0.681,
       "n_trades": 4659
+    },
+    {
+      "trained_at": "2026-12-01",
+      "roc_auc": 0.681,
+      "n_trades": 4659
     }
   ],
   "cv_fold_scores": [
@@ -252,5 +252,5 @@
     0.812,
     0.732
   ],
-  "n_consecutive_reliable": 15
+  "n_consecutive_reliable": 16
 }
