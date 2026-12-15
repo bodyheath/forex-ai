@@ -1,9 +1,9 @@
 {
-  "trained_at": "2026-12-08T05:58:10.897723",
+  "trained_at": "2026-12-15T11:06:08.616541",
   "model_ready": true,
   "n_trades": 4659,
   "win_rate": 0.333,
-  "roc_auc": 0.681,
+  "roc_auc": 0.691,
   "roc_auc_std": 0.092,
   "model_type": "GradientBoosting",
   "feature_cols": [
@@ -89,42 +89,42 @@
     "pair_n_samples"
   ],
   "importances": {
-    "confidence": 0.0093,
-    "tech_score": 0.0169,
-    "fund_score": 0.0106,
-    "sent_score": 0.0093,
-    "pos_score": 0.0088,
+    "confidence": 0.01,
+    "tech_score": 0.017,
+    "fund_score": 0.0126,
+    "sent_score": 0.0095,
+    "pos_score": 0.0109,
     "macro_score": 0.0,
     "rsi14": 0.0004,
     "macd_signal": 0.0,
-    "atr_pct": 0.0007,
-    "reward_risk": 0.0107,
-    "direction_buy": 0.0321,
-    "mtf_count": 0.0093,
+    "atr_pct": 0.0,
+    "reward_risk": 0.0112,
+    "direction_buy": 0.032,
+    "mtf_count": 0.0108,
     "ribbon_aligned": 0.0,
-    "month_sin": 0.2108,
-    "month_cos": 0.2728,
-    "grade_num": 0.096,
+    "month_sin": 0.2261,
+    "month_cos": 0.2582,
+    "grade_num": 0.0943,
     "rsi_extreme": 0.0,
     "bb_pos_num": 0.0,
     "above_200ma": 0.0,
     "dxy_direction_num": 0.0,
     "market_regime_num": 0.0,
     "patience_score": 0.0,
-    "day_of_week": 0.0143,
-    "hour_sin": 0.0006,
+    "day_of_week": 0.0123,
+    "hour_sin": 0.0,
     "hour_cos": 0.0004,
-    "corr_agreement_count": 0.0381,
+    "corr_agreement_count": 0.0352,
     "atr_percentile_6m": 0.0,
     "consecutive_weeks_trending": 0.0,
     "cot_momentum_num": 0.0,
     "fund_alignment_num": 0.0,
-    "fund_aligned_count": 0.1964,
+    "fund_aligned_count": 0.1922,
     "rr_over_2": 0.0033,
     "high_conf": 0.0,
     "ribbon_state_num": 0.0,
     "divergence_present": 0.0,
-    "hour_auckland": 0.0592,
+    "hour_auckland": 0.0636,
     "vix_level": 0.0,
     "is_ranging": 0.0,
     "fund_tail_high": 0.0,
@@ -184,8 +184,8 @@
   "n_interaction_features": 5,
   "min_samples_enforced": 15,
   "complexity_penalty": true,
-  "temporal_holdout_auc": 0.883,
-  "overfit_gap": -0.202,
+  "temporal_holdout_auc": 0.886,
+  "overfit_gap": -0.195,
   "is_healthy": true,
   "period_win_rates": [
     0.379,
@@ -194,11 +194,6 @@
   ],
   "period_stable": false,
   "accuracy_history": [
-    {
-      "trained_at": "2026-10-13",
-      "roc_auc": 0.73,
-      "n_trades": 4416
-    },
     {
       "trained_at": "2026-10-19",
       "roc_auc": 0.708,
@@ -243,14 +238,19 @@
       "trained_at": "2026-12-08",
       "roc_auc": 0.681,
       "n_trades": 4659
+    },
+    {
+      "trained_at": "2026-12-15",
+      "roc_auc": 0.691,
+      "n_trades": 4659
     }
   ],
   "cv_fold_scores": [
-    0.701,
+    0.708,
     0.608,
-    0.552,
+    0.566,
     0.812,
-    0.732
+    0.762
   ],
-  "n_consecutive_reliable": 17
+  "n_consecutive_reliable": 18
 }
